@@ -1,0 +1,5 @@
+# Bu dosya örnektir. Mevcut configuration.yaml dosyanıza yalnızca ilgili satırları ekleyin.
+frontend:
+  extra_module_url:
+    - /local/ha-hizli-menu.js?v=1.0.0
+# Zaten frontend: veya extra_module_url: varsa ikinci bölüm oluşturmayın.
